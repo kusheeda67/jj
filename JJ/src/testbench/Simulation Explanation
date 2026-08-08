@@ -1,0 +1,6 @@
+| Time (ns) | S | R | Q        | Qbar     | Operation     |
+| --------- | - | - | -------- | -------- | ------------- |
+| 0–10      | 0 | 0 | Previous | Previous | Hold          |
+| 10–20     | 1 | 0 | 1        | 0        | Set           |
+| 20–30     | 0 | 1 | 0        | 1        | Reset         |
+| 30–40     | 1 | 1 | X        | X        | Invalid state |
